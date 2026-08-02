@@ -35,11 +35,25 @@ body {
   background-attachment: fixed;
   line-height: 1.6;
   overflow-x: hidden;
+  overflow-y: auto;
+  overscroll-behavior: none;
+  touch-action: manipulation;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+  -webkit-tap-highlight-color: transparent;
 }
+
+html { overscroll-behavior: none; }
+
+/* biarkan teks pada form bisa dipilih/diisi normal */
+input, textarea, select { -webkit-user-select: text; -moz-user-select: text; -ms-user-select: text; user-select: text; }
 
 .container { width: min(1180px, 92%); margin-inline: auto; }
 
-img, svg { display: block; max-width: 100%; }
+img, svg { display: block; max-width: 100%; -webkit-user-drag: none; user-drag: none; }
 
 a { text-decoration: none; color: inherit; }
 
