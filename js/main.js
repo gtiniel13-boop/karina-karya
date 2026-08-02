@@ -4,6 +4,37 @@
 
   document.documentElement.classList.add("js");
 
+  // ===== Blokir zoom & drag =====
+
+  // Blokir pinch-zoom (2 jari) di HP — scroll 1 jari tetap berfungsi
+  document.addEventListener("touchmove", function (e) {
+    if (e.touches.length > 1) e.preventDefault();
+  }, { passive: false });
+
+  // Blokir zoom mouse (Ctrl + scroll)
+  window.addEventListener("wheel", function (e) {
+    if (e.ctrlKey) e.preventDefault();
+  }, { passive: false });
+
+  // Blokir zoom keyboard (Ctrl + / - / 0 / =)
+  document.addEventListener("keydown", function (e) {
+    if ((e.ctrlKey || e.metaKey) && ["+", "=", "-", "_", "0"].indexOf(e.key) !== -1) {
+      e.preventDefault();
+    }
+  });
+
+  // Blokir drag gambar/element oleh mouse
+  document.addEventListener("dragstart", function (e) {
+    e.preventDefault();
+  });
+
+  // Blokir seleksi-seret & klik-dua-kali agar tidak "menggeser" halaman
+  document.addEventListener("mousedown", function (e) {
+    var tag = e.target.tagName;
+    if (tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT") return;
+    if (e.detail >= 2) e.preventDefault();
+  });
+
   var nav = document.getElementById("nav");
   var toggle = document.getElementById("navToggle");
   var links = document.getElementById("navLinks");
