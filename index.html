@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KIRANA KARYA — Cahaya Karya UMKM Nusantara</title>
+  <meta name="description" content="Kirana Karya: platform premium produk unggulan UMKM Indonesia. Batik, kerajinan tangan, kopi pilihan, dan kuliner lokal dengan sentuhan mewah.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='48' fill='%23ffffff'/%3E%3Cpath d='M50 20c0 22 22 26 22 50 0 16-22 16-22 0 0-24 22-28 22-50z' fill='%23d4af37'/%3E%3C/svg%3E">
+</head>
+<body>
+
+  <!-- ================= NAVBAR ================= -->
+  <header class="nav" id="nav">
+    <a href="#beranda" class="brand">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 100 100"><path d="M50 18c0 24 24 28 24 54 0 18-24 18-24 0 0-26 24-30 24-54z" fill="#d4af37"/><path d="M50 28c0 18 17 21 17 41 0 13-17 13-17 0 0-20-17-23-17-41 0-10 17-10 17 0z" fill="#fff"/></svg>
+      </span>
+      <span class="brand-text">KIRANA <em>Karya</em></span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#beranda">Beranda</a>
+      <a href="#tentang">Tentang</a>
+      <a href="#produk">Produk</a>
+      <a href="#keunggulan">Keunggulan</a>
+      <a href="#galeri">Galeri</a>
+      <a href="#kontak">Kontak</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="#kontak" class="btn btn-gold blob">Mulai Kolaborasi</a>
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-label="Buka menu">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <!-- ================= HERO ================= -->
+  <section class="hero" id="beranda">
+    <div class="hero-orb orb-1"></div>
+    <div class="hero-orb orb-2"></div>
+    <div class="hero-orb orb-3"></div>
+
+    <div class="hero-inner">
+      <span class="eyebrow blob-rev">✦ Cahaya Karya Nusantara</span>
+      <h1 class="hero-title">
+        Sentuhan Emas
+        <span class="grad-text">Karya Anak Bangsa</span>
+        untuk Dunia
+      </h1>
+      <p class="hero-sub">
+        Kirana Karya menghadirkan produk UMKM terbaik Indonesia — dari tangan para perajin,
+        pembatik, dan penumbuh rasa — dalam balutan kemasan mewah yang layak dipajang di rumah manapun.
+      </p>
+      <div class="hero-actions">
+        <a href="#produk" class="btn btn-gold blob-lg">Jelajahi Koleksi</a>
+        <a href="#tentang" class="btn btn-line blob-lg">Cerita Kami</a>
+      </div>
+
+      <div class="hero-badges">
+        <div class="badge blob"><span class="badge-num">120+</span><span class="badge-txt">Perajin Terkurasi</span></div>
+        <div class="badge blob"><span class="badge-num">34</span><span class="badge-txt">Provinsi</span></div>
+        <div class="badge blob"><span class="badge-num">4.9★</span><span class="badge-txt">Rating Pelanggan</span></div>
+      </div>
+    </div>
+
+    <!-- floating product card -->
+    <div class="hero-card float-card">
+      <div class="hero-card-top">
+        <span class="hero-card-chip">Produk Pilihan Pekan Ini</span>
+        <span class="hero-card-price">Rp 285.000</span>
+      </div>
+      <div class="hero-card-art">
+        <svg viewBox="0 0 240 160">
+          <defs>
+            <linearGradient id="batchGold" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#f0d49a"/><stop offset="1" stop-color="#b8860b"/>
+            </linearGradient>
+          </defs>
+          <rect x="20" y="40" width="200" height="90" rx="14" fill="#fff8ea" stroke="#d4af37" stroke-width="2"/>
+          <path d="M120 55 l18 22 -18 22 -18 -22z" fill="url(#batchGold)"/>
+          <circle cx="120" cy="77" r="6" fill="#fff"/>
+          <path d="M70 95 q15 -18 30 0 q15 18 30 0" stroke="#d4af37" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+          <circle cx="52" cy="70" r="4" fill="#d4af37" opacity="0.7"/>
+          <circle cx="188" cy="70" r="4" fill="#d4af37" opacity="0.7"/>
+        </svg>
+      </div>
+      <div class="hero-card-info">
+        <div>
+          <strong>Batik Kirana Emas</strong>
+          <span>Pekalongan, Jawa Tengah</span>
+        </div>
+        <a href="#produk" class="hero-card-btn blob">+</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= MARQUEE ================= -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>Batik Tulis</span><i class="dot">✦</i>
+      <span>Tenun Ikat</span><i class="dot">✦</i>
+      <span>Kerajinan Rotan</span><i class="dot">✦</i>
+      <span>Kopi Spesialti</span><i class="dot">✦</i>
+      <span>Kuliner Lokal</span><i class="dot">✦</i>
+      <span>Keramik Tangan</span><i class="dot">✦</i>
+      <span>Batik Tulis</span><i class="dot">✦</i>
+      <span>Tenun Ikat</span><i class="dot">✦</i>
+      <span>Kerajinan Rotan</span><i class="dot">✦</i>
+      <span>Kopi Spesialti</span><i class="dot">✦</i>
+    </div>
+  </div>
+
+  <!-- ================= TENTANG ================= -->
+  <section class="section" id="tentang">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow blob">Tentang Kirana Karya</span>
+        <h2 class="section-title">Lebih dari Sekadar <span class="grad-text">Toko</span></h2>
+        <p class="section-sub">Sebuah gerakan menghidupkan kriya Nusantara dengan standar premium.</p>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-visual">
+          <div class="blob-frame">
+            <svg viewBox="0 0 480 520" class="about-art" aria-hidden="true">
+              <defs>
+                <linearGradient id="wGold" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#e9cf9b"/><stop offset="1" stop-color="#b8860b"/>
+                </linearGradient>
+              </defs>
+              <circle cx="240" cy="255" r="205" fill="#fff8ea"/>
+              <circle cx="240" cy="255" r="172" fill="#fff"/>
+              <path d="M240 110 q70 80 0 150 q-70 -70 0 -150z" fill="url(#wGold)" opacity="0.9"/>
+              <path d="M240 150 q46 52 0 96 q-46 -44 0 -96z" fill="#fff8ea"/>
+              <path d="M120 330 q90 70 240 30 q-20 90 -120 80 q-120 -10 -120 -110z" fill="url(#wGold)" opacity="0.75"/>
+              <circle cx="180" cy="360" r="14" fill="#fff" opacity="0.85"/>
+              <circle cx="300" cy="335" r="9" fill="#fff" opacity="0.7"/>
+              <path d="M150 420 q40 26 100 8" stroke="#b8860b" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.5"/>
+            </svg>
+            <div class="blob-frame-chip">
+              <span class="chip-num">Sejak 2016</span>
+              <span class="chip-txt">10 Tahun Mengayomi 120+ Perajin</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-content">
+          <h3>Keahlian Tangan, <em>Standar Kelas Dunia</em></h3>
+          <p>Bermula dari satu bangku pembatik di Pekalongan, Kirana Karya tumbuh menjadi rumah
+             bagi ratusan UMKM terpilih di seluruh Indonesia. Kami kurasi, kembangkan kemasan,
+             dan pasarkan karya terbaik — agar pelaku usaha kecil bisa tampil sejajar merek mewah dunia.</p>
+          <ul class="about-list">
+            <li><span class="list-mark">✦</span> Kurasi ketat &amp; audit mutu berkala</li>
+            <li><span class="list-mark">✦</span> Pendampingan desain &amp; kemasan premium</li>
+            <li><span class="list-mark">✦</span> Distribusi ke 12 negara tujuan ekspor</li>
+            <li><span class="list-mark">✦</span> Transparansi 100% kepada perajin</li>
+          </ul>
+          <a href="#kontak" class="btn btn-gold blob">Gabung Jadi Mitra</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PRODUK ================= -->
+  <section class="section section-tint" id="produk">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow blob">Koleksi Unggulan</span>
+        <h2 class="section-title">Produk Pilihan <span class="grad-text">Paling Diminati</span></h2>
+        <p class="section-sub">Setiap karya melewati kurasi ketat — mulai bahan baku hingga sentuhan akhir.</p>
+      </div>
+
+      <div class="products-grid">
+        <article class="product-card blob-card">
+          <div class="product-media">
+            <svg viewBox="0 0 300 220">
+              <defs>
+                <linearGradient id="gBatik" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#d4af37"/><stop offset="1" stop-color="#7a5200"/>
+                </linearGradient>
+              </defs>
+              <rect x="25" y="25" width="250" height="170" rx="12" fill="#fff8ea"/>
+              <g fill="none" stroke="#b8860b" stroke-width="3" opacity="0.7">
+                <path d="M150 40 l20 60 h-40 z"/>
+                <path d="M150 185 l20 -60 h-40 z"/>
+                <path d="M60 120 l55 20 v-40 z"/>
+                <path d="M240 120 l-55 20 v-40 z"/>
+              </g>
+              <circle cx="150" cy="120" r="22" fill="url(#gBatik)"/>
+              <circle cx="150" cy="120" r="10" fill="#fff8ea"/>
+            </svg>
+            <span class="product-tag blob">Bestseller</span>
+          </div>
+          <div class="product-body">
+            <h3>Batik Tulis Kirana Emas</h3>
+            <p>Kain sutra premium dengan motif prada asli, dibatik tangan selama 14 hari.</p>
+            <div class="product-foot">
+              <span class="product-price">Rp 285.000</span>
+              <a href="#kontak" class="btn btn-gold btn-sm blob">Pesan</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card blob-card">
+          <div class="product-media">
+            <svg viewBox="0 0 300 220">
+              <defs>
+                <linearGradient id="gKopi" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#6b4a2f"/><stop offset="1" stop-color="#3a2512"/>
+                </linearGradient>
+              </defs>
+              <circle cx="150" cy="150" r="58" fill="#6b4a2f" opacity="0.12"/>
+              <rect x="95" y="60" width="110" height="105" rx="14" fill="#fff8ea" stroke="#6b4a2f" stroke-width="3"/>
+              <path d="M95 150 h110 l-10 28 h-90 z" fill="#6b4a2f" opacity="0.85"/>
+              <path d="M125 60 a25 30 0 0 1 50 0" fill="none" stroke="#6b4a2f" stroke-width="4" stroke-linecap="round"/>
+              <circle cx="150" cy="122" r="12" fill="#3a2512"/>
+              <circle cx="150" cy="122" r="5" fill="#fff8ea"/>
+              <path d="M60 150 q20 12 35 0 M245 150 q-20 12 -35 0" stroke="#6b4a2f" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.6"/>
+            </svg>
+            <span class="product-tag blob">Kopi</span>
+          </div>
+          <div class="product-body">
+            <h3>Kopi Gayo Kirana</h3>
+            <p>Robusta pegunungan Gayo dengan fermentasi madu, rasa cokelat &amp; rempah.</p>
+            <div class="product-foot">
+              <span class="product-price">Rp 120.000</span>
+              <a href="#kontak" class="btn btn-gold btn-sm blob">Pesan</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card blob-card">
+          <div class="product-media">
+            <svg viewBox="0 0 300 220">
+              <defs>
+                <linearGradient id="gTenun" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#c9a24b"/><stop offset="1" stop-color="#8a6a1e"/>
+                </linearGradient>
+              </defs>
+              <rect x="40" y="35" width="220" height="150" rx="10" fill="#fff8ea" stroke="#b8860b" stroke-width="3"/>
+              <g stroke="#b8860b" stroke-width="3" opacity="0.6">
+                <line x1="40" y1="75" x2="260" y2="75"/>
+                <line x1="40" y1="115" x2="260" y2="115"/>
+                <line x1="40" y1="155" x2="260" y2="155"/>
+              </g>
+              <g fill="#d4af37">
+                <rect x="70" y="45" width="26" height="22" rx="4"/>
+                <rect x="130" y="85" width="26" height="22" rx="4"/>
+                <rect x="190" y="45" width="26" height="22" rx="4"/>
+              </g>
+              <path d="M150 35 v150" stroke="#c9a24b" stroke-width="2" opacity="0.5" stroke-dasharray="6 6"/>
+            </svg>
+            <span class="product-tag blob">Kerajinan</span>
+          </div>
+          <div class="product-body">
+            <h3>Tenun Ikat Sumba</h3>
+            <p>Tenun tangan asli Sumba dengan pewarna alami dan motif bersejarah.</p>
+            <div class="product-foot">
+              <span class="product-price">Rp 650.000</span>
+              <a href="#kontak" class="btn btn-gold btn-sm blob">Pesan</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card blob-card">
+          <div class="product-media">
+            <svg viewBox="0 0 300 220">
+              <defs>
+                <linearGradient id="gRotan" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#d9a86c"/><stop offset="1" stop-color="#9c6b3f"/>
+                </linearGradient>
+              </defs>
+              <path d="M110 60 q-30 50 10 105 q40 55 90 10 q50 -45 0 -95 q-50 -50 -100 -20z" fill="none" stroke="#9c6b3f" stroke-width="6" stroke-linecap="round"/>
+              <path d="M115 80 q-20 45 10 88 q30 43 74 10 q44 -33 10 -80 q-34 -47 -94 -18z" fill="none" stroke="#d9a86c" stroke-width="4" stroke-linecap="round"/>
+              <ellipse cx="150" cy="125" rx="40" ry="45" fill="#fff8ea" stroke="#9c6b3f" stroke-width="4"/>
+              <path d="M150 80 v90 M110 125 h80" stroke="#9c6b3f" stroke-width="3" opacity="0.7"/>
+            </svg>
+            <span class="product-tag blob">Kerajinan</span>
+          </div>
+          <div class="product-body">
+            <h3>Kursi Rotan Tangan</h3>
+            <p>Anyaman rotan asli Cirebon, kuat dan elegan untuk rumah masa kini.</p>
+            <div class="product-foot">
+              <span class="product-price">Rp 1.450.000</span>
+              <a href="#kontak" class="btn btn-gold btn-sm blob">Pesan</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card blob-card">
+          <div class="product-media">
+            <svg viewBox="0 0 300 220">
+              <defs>
+                <linearGradient id="gKuliner" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#b8860b"/><stop offset="1" stop-color="#7a5200"/>
+                </linearGradient>
+              </defs>
+              <circle cx="150" cy="120" r="58" fill="#fff8ea"/>
+              <circle cx="150" cy="120" r="50" fill="none" stroke="#b8860b" stroke-width="3" stroke-dasharray="10 7"/>
+              <path d="M150 90 q20 20 0 38 q-20 -18 0 -38z" fill="url(#gKuliner)"/>
+              <path d="M150 145 q16 16 0 30 q-16 -14 0 -30z" fill="url(#gKuliner)" opacity="0.8"/>
+              <path d="M150 100 l30 -18 M150 140 l30 16" stroke="#b8860b" stroke-width="2.5" opacity="0.7"/>
+            </svg>
+            <span class="product-tag blob">Kuliner</span>
+          </div>
+          <div class="product-body">
+            <h3>Madu Hutan Kirana</h3>
+            <p>Madu liar dari hutan Sumbawa, dikemas botol kristal mewah.</p>
+            <div class="product-foot">
+              <span class="product-price">Rp 95.000</span>
+              <a href="#kontak" class="btn btn-gold btn-sm blob">Pesan</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card blob-card">
+          <div class="product-media">
+            <svg viewBox="0 0 300 220">
+              <defs>
+                <linearGradient id="gKeramik" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#e7dcc9"/><stop offset="1" stop-color="#b7a284"/>
+                </linearGradient>
+              </defs>
+              <ellipse cx="150" cy="150" rx="78" ry="26" fill="#b7a284" opacity="0.25"/>
+              <path d="M95 80 q55 -40 110 0 q-6 60 -55 60 q-49 0 -55 -60z" fill="#fff8ea" stroke="#b7a284" stroke-width="4"/>
+              <path d="M105 70 q45 -28 90 0 q-6 50 -45 50 q-39 0 -45 -50z" fill="#e7dcc9"/>
+              <path d="M95 80 v55 M205 80 v55" stroke="#b7a284" stroke-width="4" stroke-linecap="round"/>
+              <path d="M95 135 q55 30 110 0" fill="none" stroke="#b7a284" stroke-width="4"/>
+            </svg>
+            <span class="product-tag blob">Keramik</span>
+          </div>
+          <div class="product-body">
+            <h3>Vas Keramik Plered</h3>
+            <p>Keramik bakar tinggi dari Plered, dengan glasir abu-abu alami.</p>
+            <div class="product-foot">
+              <span class="product-price">Rp 375.000</span>
+              <a href="#kontak" class="btn btn-gold btn-sm blob">Pesan</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= STATISTIK ================= -->
+  <section class="stats" id="statistik">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat blob-stat">
+          <span class="stat-num" data-count="120">0</span><span class="stat-plus">+</span>
+          <span class="stat-label">Perajin Binaan</span>
+        </div>
+        <div class="stat blob-stat">
+          <span class="stat-num" data-count="34">0</span>
+          <span class="stat-label">Provinsi</span>
+        </div>
+        <div class="stat blob-stat">
+          <span class="stat-num" data-count="180">0</span><span class="stat-plus">K</span>
+          <span class="stat-label">Pesanan Terkirim</span>
+        </div>
+        <div class="stat blob-stat">
+          <span class="stat-num" data-count="12">0</span>
+          <span class="stat-label">Negara Tujuan</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= KEUNGGULAN ================= -->
+  <section class="section" id="keunggulan">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow blob">Mengapa Kirana Karya</span>
+        <h2 class="section-title">Keunggulan <span class="grad-text">Layanan Premium</span></h2>
+        <p class="section-sub">Kami merawat detail dari hulu hingga hilir — karena kemewahan ada di dalam detail.</p>
+      </div>
+
+      <div class="feature-grid">
+        <div class="feature blob-card">
+          <div class="feature-ic">
+            <svg viewBox="0 0 64 64"><path d="M32 6 l6 16 17 2 -13 12 4 17 -14 -9 -14 9 4 -17 -13 -12 17 -2z" fill="#d4af37"/></svg>
+          </div>
+          <h3>Kurasi Ketat</h3>
+          <p>Hanya 1 dari 20 produk yang lolos masuk katalog Kirana Karya.</p>
+        </div>
+        <div class="feature blob-card">
+          <div class="feature-ic">
+            <svg viewBox="0 0 64 64"><path d="M10 44 v8 h44 v-8 M32 8 v40 M20 20 h24 M20 30 h24 M20 40 h24" stroke="#b8860b" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Kemasan Mewah</h3>
+          <p>Desain kemasan premium yang siap bersaing di pasar internasional.</p>
+        </div>
+        <div class="feature blob-card">
+          <div class="feature-ic">
+            <svg viewBox="0 0 64 64"><path d="M12 30 c0 -18 40 -18 40 0 M12 38 c0 -14 40 -14 40 0 M12 46 c0 -10 40 -10 40 0 M24 52 h16" stroke="#b8860b" stroke-width="4" fill="none" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Kualitas Terjamin</h3>
+          <p>Audit mutu berkala dan garansi pengembalian 14 hari.</p>
+        </div>
+        <div class="feature blob-card">
+          <div class="feature-ic">
+            <svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="22" stroke="#b8860b" stroke-width="4" fill="none"/><path d="M32 22 v10 l8 6" stroke="#b8860b" stroke-width="4" fill="none" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Pengiriman Global</h3>
+          <p>Jangkauan ekspor ke 12 negara dengan logistik yang aman &amp; cepat.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= TESTIMONI ================= -->
+  <section class="section section-tint" id="testimoni">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow blob">Kata Mereka</span>
+        <h2 class="section-title">Dipercaya Ribuan <span class="grad-text">Pelanggan</span></h2>
+        <p class="section-sub">Dari kolektor lokal hingga toko desain di luar negeri.</p>
+      </div>
+
+      <div class="testi-grid">
+        <figure class="testi blob-card">
+          <div class="stars" aria-hidden="true">★★★★★</div>
+          <blockquote>"Kemasannya mewah sekali, sampai ragu mau dibuka. Batiknya juga luar biasa halus. Kirana Karya benar-benar naikkan kelas UMKM lokal."</blockquote>
+          <figcaption><span class="avatar blob">AN</span><span><strong>Anindya Putri</strong><small>Interior Designer, Jakarta</small></span></figcaption>
+        </figure>
+        <figure class="testi blob-card">
+          <div class="stars" aria-hidden="true">★★★★★</div>
+          <blockquote>"Kami memesan 200 set untuk hampers perusahaan. Kualitas konsisten dan tepat waktu. Sekarang jadi vendor tetap kami."</blockquote>
+          <figcaption><span class="avatar blob">RB</span><span><strong>Raka Budiman</strong><small>CEO, Nusantara Corp</small></span></figcaption>
+        </figure>
+        <figure class="testi blob-card">
+          <div class="stars" aria-hidden="true">★★★★★</div>
+          <blockquote>"Sebagai kurator, saya kagum dengan proses kurasi mereka. Setiap produk punya cerita dan standar yang jelas. Jarang ada platform secermat ini."</blockquote>
+          <figcaption><span class="avatar blob">SM</span><span><strong>Sari Mutiara</strong><small>Kurator, Museum Nasional</small></span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= GALERI ================= -->
+  <section class="section" id="galeri">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow blob">Galeri</span>
+        <h2 class="section-title">Sepenggal <span class="grad-text">Atmosfer Kirana</span></h2>
+        <p class="section-sub">Suasana para perajin dan karya-karya yang lahir dari tangan mereka.</p>
+      </div>
+
+      <div class="gallery">
+        <figure class="gal-item gal-a blob-card"><div class="gal-badge blob">Atelier Batik</div></figure>
+        <figure class="gal-item gal-b blob-card"><div class="gal-badge blob">Roasting Kopi</div></figure>
+        <figure class="gal-item gal-c blob-card"><div class="gal-badge blob">Ruang Tenun</div></figure>
+        <figure class="gal-item gal-d blob-card"><div class="gal-badge blob">Studio Keramik</div></figure>
+        <figure class="gal-item gal-e blob-card"><div class="gal-badge blob">Anyaman Rotan</div></figure>
+        <figure class="gal-item gal-f blob-card"><div class="gal-badge blob">Kemasan Premium</div></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CTA / KONTAK ================= -->
+  <section class="section section-tint" id="kontak">
+    <div class="container">
+      <div class="cta-blob">
+        <div class="cta-text">
+          <span class="eyebrow blob">Hubungi Kami</span>
+          <h2 class="section-title">Siap Membawa Karya <span class="grad-text">UMKM ke Level Berikutnya?</span></h2>
+          <p>Baik Anda perajin yang ingin bergabung, maupun pelanggan yang ingin memesan — kami siap membantu.</p>
+          <ul class="contact-list">
+            <li><span class="list-mark">✦</span> keen.flix24@gmail.com</li>
+            <li><span class="list-mark">✦</span> +62 821-2028-9090</li>
+            <li><span class="list-mark">✦</span> Bandung Timur, Indonesia</li>
+          </ul>
+        </div>
+        <form class="contact-form blob-card" id="contactForm">
+          <input type="text" name="_website" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <label>Nama Lengkap
+            <input type="text" name="nama" placeholder="Nama Anda" required>
+          </label>
+          <label>Email
+            <input type="email" name="email" placeholder="nama@email.com" required>
+          </label>
+          <label>Kebutuhan
+            <select name="kebutuhan">
+              <option>Ingin Bergabung sebagai Perajin</option>
+              <option>Pesan Produk untuk Perusahaan</option>
+              <option>Hampers &amp; Event</option>
+              <option>Lainnya</option>
+            </select>
+          </label>
+          <label>Pesan
+            <textarea name="pesan" rows="3" placeholder="Ceritakan kebutuhan Anda..."></textarea>
+          </label>
+          <button type="submit" class="btn btn-gold blob-lg btn-full">Kirim Pesan</button>
+          <p class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#beranda" class="brand">
+            <span class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 100 100"><path d="M50 18c0 24 24 28 24 54 0 18-24 18-24 0 0-26 24-30 24-54z" fill="#d4af37"/><path d="M50 28c0 18 17 21 17 41 0 13-17 13-17 0 0-20-17-23-17-41 0-10 17-10 17 0z" fill="#fff"/></svg>
+            </span>
+            <span class="brand-text">KIRANA <em>Karya</em></span>
+          </a>
+          <p>Cahaya karya UMKM Nusantara untuk dunia. Premium dalam setiap sentuhan.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Navigasi</h4>
+          <a href="#beranda">Beranda</a>
+          <a href="#tentang">Tentang</a>
+          <a href="#produk">Produk</a>
+          <a href="#galeri">Galeri</a>
+        </div>
+        <div class="footer-col">
+          <h4>Kategori</h4>
+          <a href="#produk">Batik &amp; Tenun</a>
+          <a href="#produk">Kerajinan Tangan</a>
+          <a href="#produk">Kopi Spesialti</a>
+          <a href="#produk">Kuliner Lokal</a>
+        </div>
+        <div class="footer-col">
+          <h4>Ikuti Kami</h4>
+          <a href="#">Instagram</a>
+          <a href="#">Facebook</a>
+          <a href="#">TikTok</a>
+          <a href="#">Shopee</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Kirana Karya. Dibuat dengan ♥ untuk UMKM Indonesia.</span>
+        <span class="footer-ray" aria-hidden="true">✦ ✦ ✦</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

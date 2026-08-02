@@ -1,0 +1,16 @@
+{
+  "name": "kirana-karya-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Website Kirana Karya + backend form kontak (Vercel Serverless)",
+  "scripts": {
+    "dev": "vercel dev",
+    "build": "node --check api/contact.js"
+  },
+  "dependencies": {
+    "nodemailer": "^6.9.14"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
