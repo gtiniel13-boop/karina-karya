@@ -4,8 +4,7 @@
   "private": true,
   "description": "Website Kirana Karya + backend form kontak (Vercel Serverless)",
   "scripts": {
-    "dev": "vercel dev",
-    "build": "node --check api/contact.js"
+    "dev": "vercel dev"
   },
   "dependencies": {
     "nodemailer": "^6.9.14"
